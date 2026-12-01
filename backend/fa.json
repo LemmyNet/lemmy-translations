@@ -33,6 +33,6 @@
     "notification_mod_action_subject": "اقدام نظارتی {kind} علیه شما انجام شد",
     "notification_mod_action_body": "اقدام نظارتی علیه شما انجام شد.<br>دلیل: {reason}<br>لطفاً برای مشاهده جزئیات بیشتر به صفحه <a href=\"{inbox_link}\">Modlog</a> مراجعه کنید.",
     "notification_mod_action_reverted_subject": "اقدام نظارتی {kind} علیه شما لغو شد",
-    "notification_mod_action_reverted_body": "اقدام نظارتی علیه شما لغو شد.<br>دلیل: {reason}<br>لطفاً برای مشاهده جزئیات بیشتر به صفحه <a href=\"{inbox_link}\">Modlog</a> مراجعه کنید.",
+    "notification_mod_action_reverted_body": "اقدام نظارتی علیه شما لغو شد.<br>دلیل: {reason}<br>لطفاً برای مشاهده جزئیات بیشتر به صفحه <a href=\"{inbox_link}\">Modlog</a> مراجعه کنید",
     "welcome_post_title": "به لمی خوش آمدید!"
 }
