@@ -1063,6 +1063,5 @@
     "resend_verification_email_help": "نشانی ایمیلی را که با آن ثبت‌نام کرده‌اید وارد کنید. پیش از درخواست ایمیل دیگر، پوشهٔ هرزنامه را چک کنید.",
     "resend_verification_email_requested": "اگر این نشانی به حسابی در انتظار تأیید تعلق داشته باشد و سقف ارسال اجازه بدهد، ایمیلی برای تأیید می‌فرستیم. صندوق ورودی و پوشهٔ هرزنامه را چک کنید.",
     "resend_verification_email_failed": "درخواست شما کامل نشد. اتصال خود را بررسی کنید و دوباره تلاش کنید.",
-    "rate_limit_resend_verification_email": "ایمیل‌های تأیید به‌ازای هر IP",
-    "rate_limit_resend_verification_email_per_account": "ایمیل‌های تأیید به‌ازای هر حساب"
+    "rate_limit_resend_verification_email": "ایمیل‌های تأیید به‌ازای هر IP"
 }

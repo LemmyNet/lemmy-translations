@@ -1033,6 +1033,5 @@
     "resend_verification_email_help": "請輸入您註冊時使用的電子郵件地址。在要求重新發送郵件前，請先檢查您的垃圾郵件資料夾。",
     "resend_verification_email_requested": "若此地址屬於待驗證帳號，且未超過發送限制，我們將寄送一封驗證郵件。請檢查您的收件匣與垃圾郵件資料夾。",
     "resend_verification_email_failed": "無法完成您的請求。請檢查網路連線並再試一次。",
-    "rate_limit_resend_verification_email": "每個 IP 的驗證郵件",
-    "rate_limit_resend_verification_email_per_account": "每個帳號的驗證郵件"
+    "rate_limit_resend_verification_email": "每個 IP 的驗證郵件"
 }
