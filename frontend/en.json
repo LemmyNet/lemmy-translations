@@ -288,6 +288,8 @@
   "post_sort_type": "Post sort type",
   "comment_sort_type": "Comment sort type",
   "sort": "Sort",
+  "post_score": "Post score",
+  "comment_score": "Comment score",
   "listing_type": "Listing type",
   "listing_mode": "Listing mode",
   "low_bandwidth_mode": "Low bandwidth mode",
