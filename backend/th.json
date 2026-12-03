@@ -1,1 +1,24 @@
-{}
+{
+    "registration_approved_subject": "การลงทะเบียนได้รับการอนุมัติแล้วสำหรับคุณ {username}",
+    "registration_approved_body": "การสมัครการลงทะเบียนของคุณได้รับการอนุมัติแล้ว ยินดีต้อนรับสู่ {hostname}!",
+    "registration_denied_subject": "การลงทะเบียนถูกปฏิเสธสำหรับคุณ {username}",
+    "password_reset_subject": "การตั้งรหัสผ่านใหม่สำหรับคุณ {username}",
+    "password_reset_body": "<h1>คำขอการตั้งรหัสผ่านใหม่สำหรับคุณ {username}</h1><br><a href=\"{reset_link}\">คลิกที่นี่เพื่อตั้งรหัสผ่านของคุณใหม่</a>",
+    "verify_email_subject": "ยืนยันที่อยู่อีเมลของคุณสำหรับ {hostname}",
+    "email_verified_subject": "อีเมลได้รับการยืนยันแล้วสำหรับคุณ {username}",
+    "email_verified_body": "อีเมลของคุณได้รับการยืนยันแล้ว",
+    "verify_email_body": "กรุณาคลิกที่ลิงค์ด้านล่างเพื่อยืนยันที่อยู่อีเมลของคุณสำหรับบัญชี @{username}@{hostname} ไม่ต้องสนใจอีเมลฉบับนี้หากบัญชีดังกล่าวไม่ใช่ของคุณ<br><br><a href=\"{verify_link}\">ยืนยันอีเมลของคุณ</a>",
+    "verify_email_body_with_application": "กรุณาคลิกที่ลิงค์ด้านล่างเพื่อยืนยันที่อยู่อีเมลของคุณสำหรับบัญชี @{username}@{hostname} จากนั้นรอให้การสมัครของคุณได้รับการอนุมัติ ไม่ต้องสนใจอีเมลฉบับนี้หากบัญชีดังกล่าวไม่ใช่ของคุณ<br><br><a href=\"{verify_link}\">ยืนยันอีเมลของคุณ</a>",
+    "notification_post_reply_subject": "การตอบกลับจากคุณ {username}",
+    "notification_post_reply_body": "<h1>ตอบกลับโพสต์</h1><br><div>คุณ {username} ได้ตอบกลับ \"{post_title}\": {comment_text}</div><br><a href=\"{comment_link}\">ความคิดเห็น</a> <a href=\"{inbox_link}\">กล่องจดหมาย</a>",
+    "notification_comment_reply_subject": "การตอบกลับจากคุณ {username}",
+    "notification_comment_reply_body": "<h1>การตอบกลับความคิดเห็น</h1><br><div>คุณ {username} ได้ตอบกลับ \"{parent_comment_text}\" ใน \"{post_title}\": {comment_text}</div><br><a href=\"{comment_link}\">ความคิดเห็น</a> <a href=\"{inbox_link}\">กล่องจดหมาย</a>",
+    "notification_mentioned_by_subject": "ถูกกล่าวถึงโดยคุณ {username}",
+    "notification_mentioned_by_body": "<h1>การกล่าวถึงบุคคล</h1><br><div>คุณ {username} ได้กล่าวถึงคุณ: {comment_text}</div><br><a href=\"{comment_link}\">ความคิดเห็น</a> <a href=\"{inbox_link}\">กล่องจดหมาย</a>",
+    "notification_private_message_subject": "ข้อความส่วนตัวจากคุณ {username}",
+    "notification_private_message_body": "<h1>ข้อความส่วนตัว</h1><br><div>คุณ {username} ได้ส่งข้อความส่วนตัวถึงคุณ: {message_text}</div><br><a href=\"{inbox_link}\">กล่องจดหมาย</a>",
+    "new_application_subject": "คุณ {username} ได้ยื่นสมัครเพื่อเข้าร่วม {hostname}",
+    "new_application_body": "กรุณาคลิกที่ลิงค์ด้านล่างเพื่อดูการสมัคร<br><br><a href=\"{applications_link}\">ดูใบสมัคร</a>",
+    "new_report_subject": "การรายงานใหม่ได้ถูกสร้างขึ้นโดย {reporter_username} สำหรับ {reported_username} ใน {hostname}",
+    "new_report_body": "กรุณาคลิกที่ลิงค์ด้านล่างเพื่อดูรายงานทั้งหมด<br><br><a href=\"{reports_link}\">ดูใบรายงาน</a>"
+}
