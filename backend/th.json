@@ -66,5 +66,14 @@
     "locked_post_x": "ได้ล็อกโพสต์ {post} แล้ว",
     "unlocked_post_x": "ได้ยกเลิกล็อกโพสต์ {post} แล้ว",
     "removed_comment_x": "ได้ลบความคิดเห็น {comment_content} ออกแล้ว",
-    "restored_comment_x": "ได้นำความคิดเห็น {comment_content} กลับคืนมาแล้ว"
+    "restored_comment_x": "ได้นำความคิดเห็น {comment_content} กลับคืนมาแล้ว",
+    "removed_community_x": "ได้ลบชุมชน /c/{community} ออกแล้ว",
+    "restored_community_x": "ได้นำชุมชน /c/{community} กลับคืนมาแล้ว",
+    "removed_post_x": "ได้ลบโพสต์ {post} แล้ว",
+    "restored_post_x": "ได้นำโพสต์ {post} กลับคืนมาแล้ว",
+    "transferred_community_x_to_user_y": "ได้โอนถ่ายชุมชน /c/{community} ไปยังคุณ /u/{username} แล้ว",
+    "locked_comment_x": "ได้ล็อกความคิดเห็น {comment_content} แล้ว",
+    "unlocked_comment_x": "ได้ยกเลิกล็อกความคิดเห็น {comment_content} แล้ว",
+    "submitted_post_with_meta_info": "ถูกส่งโดย <a href=\"{actor_url}\">{creator_name}</a>&nbsp;ไปยัง&nbsp;<a href=\"{community_url}\">{community_name}</a><br>{num_points} คะแนน | <a href=\"{post_url}\">{num_comments} ความคิดเห็น</a>",
+    "welcome_post_body": "คุณสามารถเริ่มต้นได้จากการ[อ่านเอกสารคู่มือ](https://join-lemmy.org/docs/index.html) นี้\n\nเซอร์เวอร์ของคุณได้รับการเข้าร่วมกับ Lemmyverse แล้ว ไปยังแท็บ \"ทั้งหมด\" ในหน้าแรกสุดของเว็บเพื่อดูเนื้อหาจากเซอร์เวอร์อื่น ๆ เนื้อหานี้ยังไม่สมบูรณ์ ให้ติดตามชุมชนเพื่อรับโพสต์ใหม่ ความคิดเห็นใหม่ และการลงคะแนนเสียงทั้งหมดได้ สำหรับรายละเอียดเพิ่มเติม ดูที่[เริ่มต้นกับการเข้าร่วม](https://join-lemmy.org/docs/administration/federation_getting_started.html).\n\nหากคุณพบปัญหาใด ๆ ใน Lemmy ให้ดูที่[คู่มือการแก้ไขปัญหา](https://join-lemmy.org/docs/administration/troubleshooting.html) คุณสามารถสอบถามใน !lemmy@lemmy.ml ได้เช่นกัน หรือ[คุยกับผู้ดูแลใน Matrix](https://matrix.to/#/#lemmy-support-general:discuss.online).\n\nหากคุณต้องการรับการแจ้งเตือนถึง Lemmy เวอร์ชันใหม่ กรุณาติดตามช่องทางต่อไปนี้:\n- !announcements@lemmy.ml\n- [join-lemmy.org](https://join-lemmy.org/news)\n- [github.com](https://github.com/LemmyNet/lemmy/releases)\n\nคุณสามารถลบโพสต์หรือยกเลิกตั้งโพสต์แนะนำนี้ได้ด้วยเมนูด้านบน"
 }
