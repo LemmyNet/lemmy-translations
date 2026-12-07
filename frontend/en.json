@@ -433,6 +433,7 @@
   "language_select_placeholder": "Select language",
   "undetermined_language_warning": "Warning: If you deselect undetermined, you will not see most content.",
   "language_browser_default": "Browser default",
+  "clear_selection": "Clear selection",
   "theme_instance_default": "Instance default",
   "theme_instance_default_compact": "Instance default (compact)",
   "downvotes_disabled": "Downvotes disabled",
