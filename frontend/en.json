@@ -746,6 +746,7 @@
   "could_not_fetch_community": "Could not fetch {{community}}",
   "remote_follow": "Remote follow",
   "remote_follow_modal_title": "Subscribe from remote instance",
+  "remote_object": "Remote object",
   "blur_nsfw": "Blur NSFW content",
   "auto_expand": "Auto expand media",
   "remote_follow_invalid_instance": "{{instance}} is not a valid domain.",
