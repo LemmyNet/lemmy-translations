@@ -79,7 +79,7 @@
     "type": "نوع",
     "unread": "خوانده‌نشده",
     "replies": "پاسخ‌ها",
-    "mentions": "اشاره‌ها",
+    "mentions": "اشاره‌ها(منشن‌ها)",
     "reply_sent": "پاسخ فرستاده شد",
     "search": "جستجو",
     "overview": "نمای کلی",
@@ -897,7 +897,7 @@
     "notification_mode_all_posts_and_comments": "همهٔ نوشته‌ها و نظرات",
     "notification_mode_all_posts": "همهٔ نوشته‌ها",
     "notification_mode_all_comments": "همهٔ نظرات",
-    "notification_mode_replies_and_mentions": "پاسخ‌ها و اشاره‌ها (پیش‌فرض)",
+    "notification_mode_replies_and_mentions": "پاسخ‌ها و اشاره‌ها(منشن‌ها)",
     "notification_mode_mute": "بی‌صدا",
     "notifications_updated": "اعلان‌ها به‌روزرسانی شدند",
     "unknown_language": "زبان ناشناخته",
@@ -1063,5 +1063,7 @@
     "resend_verification_email_help": "نشانی ایمیلی را که با آن ثبت‌نام کرده‌اید وارد کنید. پیش از درخواست ایمیل دیگر، پوشهٔ هرزنامه را چک کنید.",
     "resend_verification_email_requested": "اگر این نشانی به حسابی در انتظار تأیید تعلق داشته باشد و سقف ارسال اجازه بدهد، ایمیلی برای تأیید می‌فرستیم. صندوق ورودی و پوشهٔ هرزنامه را چک کنید.",
     "resend_verification_email_failed": "درخواست شما کامل نشد. اتصال خود را بررسی کنید و دوباره تلاش کنید.",
-    "rate_limit_resend_verification_email": "ایمیل‌های تأیید به‌ازای هر IP"
+    "rate_limit_resend_verification_email": "ایمیل‌های تأیید به‌ازای هر IP",
+    "manage_communities": "مدیریت انجمن‌ها",
+    "manage_multi_communities": "مدیریت چندانجمن‌ها"
 }
