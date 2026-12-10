@@ -986,6 +986,7 @@
   "cannot_combine_community_id_and_multi_community_id": "",
   "multi_community_entry_limit_reached": "Maximum number of entries reached for multi-community",
   "too_many_requests": "Too many requests",
+  "request_to_join": "Request to join",
   "cannot_leave_mod": "Cannot leave mod",
   "tags": "Tags",
   "color": "Color",
