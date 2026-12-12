@@ -600,7 +600,6 @@
     "banned_from_community_blurb": "<1>禁止されています：</1> このコミュニティでは投稿、コメント、投票ができません。ただし、閲覧は自由にできます。",
     "publish_in_time": "{{time}}に公開",
     "scheduled_publish_time": "公開予定時間",
-    "post_title_only": "タイトルのみ",
     "controversial": "ホットな話題",
     "blur_nsfw": "NSFWコンテンツをぼかす",
     "remote_follow": "リモートフォロー",

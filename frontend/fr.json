@@ -782,8 +782,6 @@
     "loading_registration": "Chargement de l'inscription",
     "fetch_registration_error": "Impossible de récupérer la demande d'inscription",
     "view_registration": "Voir l'inscription",
-    "post_title_only": "Titre de la publication uniquement",
-    "post_url_only": "URL de la publication uniquement",
     "donation_dialog_title": "Contribuer au développement de Lemmy",
     "donation_dialog_button_hide": "Cacher",
     "disable": "Désactiver",

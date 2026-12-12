@@ -666,7 +666,6 @@
     "view_registration": "Ver registo",
     "publish_in_time": "Publicar {{time}}",
     "scheduled_publish_time": "Hora de publicação agendada",
-    "post_title_only": "Apenas títulos",
     "banned_from_community_badge": "Banido da comunidade",
     "show_content": "Mostrar conteúdo",
     "donation_dialog_title": "Apoiar o desenvolvimento do Lemmy",

@@ -838,8 +838,6 @@
     "publish_in_time": "Publicar {{time}}",
     "scheduled_publish_time": "Hora programada para publicação",
     "estimated_approval_time": "Previsão de aprovação: {{time}}",
-    "post_title_only": "Apenas o título da publicação",
-    "post_url_only": "Apenas o URL da publicação",
     "donation_dialog_title": "Apoie o desenvolvimento do Lemmy",
     "donation_dialog_button_donate": "Doar",
     "donation_dialog_button_hide": "Ocultar",

@@ -655,7 +655,6 @@
     "oauth_registration": "Tillad oprettelse via OAuth",
     "publish_in_time": "Udgiv {{time}}",
     "scheduled_publish_time": "Planlagt udgivelsestid",
-    "post_title_only": "Kun indlægstitel",
     "fedilink": "fedilink",
     "banned_from_community_badge": "Bandlyst fra fællesskab",
     "donation_dialog_title": "Støt udviklingen af Lemmy",

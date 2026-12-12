@@ -595,7 +595,6 @@
     "leave_admin_team_confirmation": "Biztosan el akarja hagyni az adminisztrátori gárdát?",
     "leaving_admin_team": "Adminisztrátori gárda elhagyása",
     "torrent_help": "A Lemmy képes tartalom megjelenítésére vagy streamelésére BitTorrent segítségével. <1>Kattintson ide</1>, ha többet akar megtudni.",
-    "post_title_only": "Csak bejegyzés cím",
     "remote_follow_prompt": "Adja meg melyik szerverről kívánja követni ezt a közösséget",
     "community_federated": "Szövetségi közösség!",
     "fetching_community": "{{community}} lekérése",

@@ -652,7 +652,6 @@
     "oauth_registration": "Tillat registrering via OAuth",
     "publish_in_time": "Legg ut {{time}}",
     "scheduled_publish_time": "Planlagt tidspunkt for utlegging",
-    "post_title_only": "Berre legg ut tittel",
     "oauth_authorization_invalid": "Feil ved innloggings­godkjenning.",
     "authentication": "Autentisering",
     "add_oauth_provider": "Legg til leverandør",
