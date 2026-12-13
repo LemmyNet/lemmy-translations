@@ -1033,5 +1033,11 @@
     "resend_verification_email_failed": "無法完成您的請求。請檢查網路連線並再試一次。",
     "rate_limit_resend_verification_email": "每個 IP 的驗證郵件",
     "manage_communities": "管理社群",
-    "manage_multi_communities": "管理多重社群"
+    "manage_multi_communities": "管理多重社群",
+    "post_score": "貼文得分",
+    "comment_score": "留言得分",
+    "clear_selection": "清除選擇",
+    "remote_object": "遠端物件",
+    "title_only": "Title only",
+    "url_only": "URL only"
 }
