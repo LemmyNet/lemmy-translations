@@ -1038,6 +1038,9 @@
     "comment_score": "留言得分",
     "clear_selection": "清除選擇",
     "remote_object": "遠端物件",
-    "title_only": "Title only",
-    "url_only": "URL only"
+    "title_only": "僅標題",
+    "url_only": "僅 URL",
+    "show_x_cross_posts_0": "顯示 {{formattedCount}} 則交叉貼文",
+    "hide_x_cross_posts_0": "隱藏 {{formattedCount}} 則交叉貼文",
+    "community_visibility_help": "社群可見度說明"
 }
